@@ -1,0 +1,1363 @@
+{
+  "network": "CRISISLENS-LOCAL-TAMPER-EVIDENT-LEDGER",
+  "version": 1,
+  "chain": [
+    {
+      "index": 0,
+      "timestamp": "2026-10-08T09:38:16.927301+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 33,
+      "data": {
+        "incident_type": "Cyber Crime",
+        "title": "Vadaj man loses ₹49.7 lakh in ‘sextortion’ scam - The Times of India",
+        "location": "India",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "d129755e2f9614023a49012d3e4bf134ace78f27d7f2fc0bd59f5a64f5622e71"
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-10-08T09:38:17.013035+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 33,
+      "data": {
+        "incident_id": 33,
+        "source_name": "Google News - Cyber Crime",
+        "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzNveDVwSHplMkpUSEZacUE5SndrX01YSXpRSzYwZkliY2VoVXhxSlBuaGhWMkVpSXFMUTBFWnJ0bjVmcUdJbFhRZ1lvRERhdlUtTDlQS1Zka2hrOGRyUm5CalZHNk1rSU5XcFFWRFZwR2hMMk5XRW56emU3VWdwdWpUOTBSUE00OXVQVUNCWm9kcTBIMXpZcl9rV1VGbzVKTndNNk9NQmhRTmZNVWtydGpVZ3o4UUNBUk9JZnB30gHDAUFVX3lxTE1rYzVSRl9wMjluRHprQi12QllaRm9UWTUxY3ExZ0xiX3JlUmFkZHBuVmxyQ2F6ZjMzeHRUNTBya0g0VHVVU3BPbTAwMVN5S3o5OG16cVF5NUV4cmNIcmRyTXhfUkduam1jRWg5aHVLd19uWDE0M0hlcHhjOGlXTmxYWldsaG9hQnBPa2lBTS1nV092X0EyU3NHRmczVEZFWFN5aTFSMG8xcnpKa1ZtUVhBOE1SaDlsTG9MdGNkWENSclVCMA?oc=5",
+        "published_at": "Mon, 05 Oct 2026 18:57:00 GMT"
+      },
+      "previous_hash": "d129755e2f9614023a49012d3e4bf134ace78f27d7f2fc0bd59f5a64f5622e71",
+      "hash": "0381227fa3534837168dd40d40aae57ceb34edf400beab04b40ccbed740698d5"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-10-08T09:38:21.825667+00:00",
+      "event_type": "CORROBORATION_RUN",
+      "entity_type": "CITIZEN_REPORT",
+      "entity_id": 1,
+      "data": {
+        "matches_found": 9,
+        "best_match_score": 60,
+        "best_incident_id": 11,
+        "resulting_status": "UNVERIFIED"
+      },
+      "previous_hash": "0381227fa3534837168dd40d40aae57ceb34edf400beab04b40ccbed740698d5",
+      "hash": "26ec8b3f8156921cd5ea19aa2a995fe3807de8333afbcef56f136aacf582241f"
+    },
+    {
+      "index": 3,
+      "timestamp": "2026-10-08T09:39:59.627478+00:00",
+      "event_type": "CORROBORATION_RUN",
+      "entity_type": "CITIZEN_REPORT",
+      "entity_id": 1,
+      "data": {
+        "matches_found": 9,
+        "best_match_score": 60,
+        "best_incident_id": 11,
+        "resulting_status": "UNVERIFIED"
+      },
+      "previous_hash": "26ec8b3f8156921cd5ea19aa2a995fe3807de8333afbcef56f136aacf582241f",
+      "hash": "73e8a45df3002ee7d795eda0a49961fdae7b30fb81410951a7ba42203b313d06"
+    },
+    {
+      "index": 4,
+      "timestamp": "2026-10-08T09:44:28.643163+00:00",
+      "event_type": "CORROBORATION_RUN",
+      "entity_type": "CITIZEN_REPORT",
+      "entity_id": 1,
+      "data": {
+        "matches_found": 9,
+        "best_match_score": 60,
+        "best_incident_id": 11,
+        "resulting_status": "UNVERIFIED"
+      },
+      "previous_hash": "73e8a45df3002ee7d795eda0a49961fdae7b30fb81410951a7ba42203b313d06",
+      "hash": "b36fc459312886654795b98a74db112d57997d673e35259c5052b85259c4ffae"
+    },
+    {
+      "index": 5,
+      "timestamp": "2026-10-08T09:46:24.092065+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 34,
+      "data": {
+        "incident_type": "Fire",
+        "title": "Ukrainian drone attack sets fire to oil tanker carrying 23 Indians off Russia's Black Sea coast; crew res - The Times of India",
+        "location": "India",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "b36fc459312886654795b98a74db112d57997d673e35259c5052b85259c4ffae",
+      "hash": "870f274770d24ee258c6b2f5f97c405ac993e5f845476eacb7173e049a71152e"
+    },
+    {
+      "index": 6,
+      "timestamp": "2026-10-08T09:46:24.387681+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 34,
+      "data": {
+        "incident_id": 34,
+        "source_name": "Google News - India",
+        "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbTBEQ215SVNrenZRdGY1Yndnd1NLLVNvOTBGanZVaFFUTjlUT2ZyWUE0OS1DTjk2Z1llb21nQWRuSTlUVHVPMWlsU0NFUUdlejZRNHg1dlIydEFRNm1FQW1IalUzRHo1eTJjZ1dDLVZVUGI4Uzd6Skc4UTF2LUVWV25CZjRaV0VLTm1yM0NYMVowMElFOEFpbW1FckNqR3BTakJpUjdKMExrVjluR1h6X2ZBTGNobWVYaTFHUVhxa3dkbGZVdTRNeFdSZG0xaGFJcXBCYzdhb2xHSlhsMVBSS3otMW9IOHJ1YlJoM0R1X0FHU2RQNnQ4RS1vOHpGQdIBgwJBVV95cUxNbTFBenF2aDBneDN6bDdJbFZ3S0VqRFVPODlUYUZxRnV3LWEwcTFCVXl2Y0ExWEVLM0dGUmQ3S2I2X1JLWldacE1PSkVhSXZZOTViUGNTSnFXVC1fa0lxVmp4eGRlb0xRZWdLRjNXUzRaN1d4eTVUeTRRa0VDYmJGTmFJNUV5dFhHM0UxajYtSUtOUllCRHU5b2J3bXBuVXkzOHQ0YTljejB0SnNTeG1XSENfcW5QYkxvTDN5UUtRMkw5eFJCU2UyN2ZpcGhxVGV0NmNCR3I4X2tMOFQ5YWtPcGtpX1ZubDVjMFowVmJJUFduN0trUEhqWWlvaE1iQXowcG1r?oc=5",
+        "published_at": "Tue, 06 Oct 2026 22:13:00 GMT"
+      },
+      "previous_hash": "870f274770d24ee258c6b2f5f97c405ac993e5f845476eacb7173e049a71152e",
+      "hash": "255738f2e51a929c2dfc8da864f14f92ead8a7c573ba6003d935b6f242981ba6"
+    },
+    {
+      "index": 7,
+      "timestamp": "2026-10-08T09:46:41.618557+00:00",
+      "event_type": "CORROBORATION_RUN",
+      "entity_type": "CITIZEN_REPORT",
+      "entity_id": 1,
+      "data": {
+        "matches_found": 9,
+        "best_match_score": 60,
+        "best_incident_id": 11,
+        "resulting_status": "UNVERIFIED"
+      },
+      "previous_hash": "255738f2e51a929c2dfc8da864f14f92ead8a7c573ba6003d935b6f242981ba6",
+      "hash": "14e06bfa2a8ed43016f242afccf39ec4103a81a209ec49bd13d9a0dfceaaecd6"
+    },
+    {
+      "index": 8,
+      "timestamp": "2026-10-08T09:48:57.861423+00:00",
+      "event_type": "CTI_ANALYSIS",
+      "entity_type": "CTI_REPORT",
+      "entity_id": 2,
+      "data": {
+        "domain": "secure-login-verify-account.xyz",
+        "risk_score": 55,
+        "risk_level": "MEDIUM",
+        "confidence": 90,
+        "indicator_count": 3
+      },
+      "previous_hash": "14e06bfa2a8ed43016f242afccf39ec4103a81a209ec49bd13d9a0dfceaaecd6",
+      "hash": "83b95e07d4d389e996a282fb5db14dc2a065828b508bd385c21b6849584acd11"
+    },
+    {
+      "index": 9,
+      "timestamp": "2026-10-08T09:49:58.582233+00:00",
+      "event_type": "CTI_ANALYSIS",
+      "entity_type": "CTI_REPORT",
+      "entity_id": 3,
+      "data": {
+        "domain": "post http",
+        "risk_score": 0,
+        "risk_level": "LOW",
+        "confidence": 60,
+        "indicator_count": 0
+      },
+      "previous_hash": "83b95e07d4d389e996a282fb5db14dc2a065828b508bd385c21b6849584acd11",
+      "hash": "6af8c4c3647b831f182285cb438d8049574e413961ccef0183d1c77462e36b10"
+    },
+    {
+      "index": 10,
+      "timestamp": "2026-10-08T09:50:21.474701+00:00",
+      "event_type": "CTI_ANALYSIS",
+      "entity_type": "CTI_REPORT",
+      "entity_id": 4,
+      "data": {
+        "domain": "secure-login-verify-account.xyz",
+        "risk_score": 55,
+        "risk_level": "MEDIUM",
+        "confidence": 90,
+        "indicator_count": 3
+      },
+      "previous_hash": "6af8c4c3647b831f182285cb438d8049574e413961ccef0183d1c77462e36b10",
+      "hash": "47d7e996958a4d1b76dab1c4a4c67bd1e119979152aba170d5fde6a8a937c2dc"
+    },
+    {
+      "index": 11,
+      "timestamp": "2026-10-15T03:53:03.351477+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 35,
+      "data": {
+        "incident_type": "General",
+        "title": "Is India investing enough in disaster risk reduction? - Down To Earth",
+        "location": "India",
+        "severity": "LOW",
+        "confidence": 65,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "47d7e996958a4d1b76dab1c4a4c67bd1e119979152aba170d5fde6a8a937c2dc",
+      "hash": "05218cf983955d5c1790a6f04a534e51ec7ecae41ad344540211b4b2447e3f1f"
+    },
+    {
+      "index": 12,
+      "timestamp": "2026-10-15T03:53:03.386391+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 35,
+      "data": {
+        "incident_id": 35,
+        "source_name": "Google News - India",
+        "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTGdLWHJjTENmOVBXeGNtWGt0OFRqWmdBVC1lT1IzMWd1Vmd0cEVoc2xHLUdlY2VsNnpFN1F5NlVKc3J6NE90Zk5xTktuVThiV2N3Sm4wQXZyVHd0RVZIVTFQbC00NEx0WjluSnZ6amt5NnVmcGRzUzRoR1NFb2xkYlhyLXB2OTlUR29ZOGZHc3RoUFRlRzRzbmlvWl9lVmvSAawBQVVfeXFMT1huelB1ZS1xc2Y0dGUyX3l2ZmI4X1dHLVlrVEJleThudkZNUk52ZE5xR0xwZjVoQ0dyMXhPTjZGWm8yMjhCd1gzdVFYYzBkZzJHVW42b2F0SldzemFwZ3UzX3FfWWJnZnlPRTdMT1dxbnNYNzlBRFZwRWtWRXFkUFlpYUFhRHVYVGppczRxMm1uclVUZ29JT09rbU1oZkJXeXhyN3lVaEpiWmdaSQ?oc=5",
+        "published_at": "Wed, 14 Oct 2026 10:12:17 GMT"
+      },
+      "previous_hash": "05218cf983955d5c1790a6f04a534e51ec7ecae41ad344540211b4b2447e3f1f",
+      "hash": "afe10891d9afdc853ec235aa63e4b87b1dce500a2443466c3f25f2a85021eb5a"
+    },
+    {
+      "index": 13,
+      "timestamp": "2026-10-15T03:53:03.442599+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 36,
+      "data": {
+        "incident_type": "General",
+        "title": "Extreme Heat is a Slow-Onset and Unequal Urban Disaster, Southasiadisasters.net Issue No.233 | August 2026 - ReliefWeb",
+        "location": "Unknown",
+        "severity": "MEDIUM",
+        "confidence": 55,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "afe10891d9afdc853ec235aa63e4b87b1dce500a2443466c3f25f2a85021eb5a",
+      "hash": "c4436a7deea6257751b82da4123865c607bbdbfdcd79749a38cbdbc08f375b28"
+    },
+    {
+      "index": 14,
+      "timestamp": "2026-10-15T03:53:03.468544+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 36,
+      "data": {
+        "incident_id": 36,
+        "source_name": "Google News - India",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONDZCRVFuQXV2WFFFMkE1THdxV0s3TDFibWlvTWRRbDlPUm43aWg1TXhFNVE4anZLdGc0YU9velUxNV9SSEN1VG5NamtzSW14MV9ydkpsMFV6dHpRRkM0U3dRZ1lzU2l0Zk9lVDFvMk9JSUVZTXdvNzlneVZQRmZFYW84YzhoMkNMUksxbUZ4QzdCZnJYV0U1WTRYZ2FzQnVoMjlGVkpDbUxmYkxzQXFpTFBHcVZ6cXJtYktvX2RZcXZKYWtSbVVjZzJQbw?oc=5",
+        "published_at": "Tue, 13 Oct 2026 13:35:54 GMT"
+      },
+      "previous_hash": "c4436a7deea6257751b82da4123865c607bbdbfdcd79749a38cbdbc08f375b28",
+      "hash": "55007dfef93707fd2611eedeb159d51074cf8676d24dcd541af4f7ab021f5d22"
+    },
+    {
+      "index": 15,
+      "timestamp": "2026-10-15T03:53:03.503536+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 36,
+      "data": {
+        "incident_id": 36,
+        "source_id": 36,
+        "evidence_type": "impact_indicator",
+        "evidence_text": "Severe conditions",
+        "confidence": 55
+      },
+      "previous_hash": "55007dfef93707fd2611eedeb159d51074cf8676d24dcd541af4f7ab021f5d22",
+      "hash": "01b9388460d31e7c9127698736ee25053abde6a9d3cb44fe0b097b130295d189"
+    },
+    {
+      "index": 16,
+      "timestamp": "2026-10-15T03:53:03.561012+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 37,
+      "data": {
+        "incident_type": "Fire",
+        "title": "Baby Thrown From 1st Floor, Many Jump To Escape Delhi Restaurant Fire - NDTV",
+        "location": "Delhi",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "01b9388460d31e7c9127698736ee25053abde6a9d3cb44fe0b097b130295d189",
+      "hash": "873afa793939b0025d45e984810d9cd64f578a66021225f89fe0a920683008a7"
+    },
+    {
+      "index": 17,
+      "timestamp": "2026-10-15T03:53:03.586673+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 37,
+      "data": {
+        "incident_id": 37,
+        "source_name": "Google News - India",
+        "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQm5DRV8ySnpYOTZWRnRUUENXajJlMm94aFFmSFVnS25qT1pvU1JmTDNzN2RLRUx2VnhYdEs2ei1WY1pHaVFHLXlwZk9ONFNXZndRNkl0eXMxdi1QV1c4cUpnOG9zZjFNaUxuNGl0MjN6Z3BSbE8tUUxlaWF2THM5eU9CR2M1cklLS1NlUkM1em5MQTZqYUVRZWFfM0EtNFNVQi1ZQmota1JzX0pFQWfSAbYBQVVfeXFMTm12ZjE4SXdoR1V1ek9BVmZ0RWdNRC1MVWlqUHhLdTlqVmhzVGRUTkdUeUY4MTNrX2hDcGZMYWJfMEp4dWEwdkQwRGx4ejIzTl9neXdYcjBjRWQ1RENhR0FEczZhTGwwRUVURzhHaUNRTDY0VTh4ZkJ2UFVEVWRTREprdEpwUFhNejdSS3NrVWtRWVJIVVk0UklQTTg5dUlIZXJ5VWpYTFJUc09XVXliZ3hURU1tcEE?oc=5",
+        "published_at": "Wed, 14 Oct 2026 16:19:02 GMT"
+      },
+      "previous_hash": "873afa793939b0025d45e984810d9cd64f578a66021225f89fe0a920683008a7",
+      "hash": "b663a5a75e58029f93b006302da6bc486192bf3bc64c51552915599671b68909"
+    },
+    {
+      "index": 18,
+      "timestamp": "2026-10-15T03:53:03.646474+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 38,
+      "data": {
+        "incident_type": "Fire",
+        "title": "Power bank fire forces plane to emergency land in India - Al Jazeera",
+        "location": "India",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "b663a5a75e58029f93b006302da6bc486192bf3bc64c51552915599671b68909",
+      "hash": "6203ec3302b60104a0621b0173ed9807c7208879e6d0c392cc6bab48916dfc79"
+    },
+    {
+      "index": 19,
+      "timestamp": "2026-10-15T03:53:03.713990+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 38,
+      "data": {
+        "incident_id": 38,
+        "source_name": "Google News - India",
+        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWJ6c3FhajJ0N0xxcXI5X1BEQklaWXppMzh0cDhKbmpiTjFPNEc4ZnNQblJaZ2FFZUI5MXRRWkZNcVBKZ2VLRFVUUkF0Q3dfQmJEd1A0MnN3cmdpUEFNWU52Y2NsWjZ3RkgxS3NyS3dHWWlILXU4ZUMtNzdFeUhaZTFHcW5rUjVmSVdrb1p2dktkR2w3ZThkdkMxQkZ4aUNhTEpIVnZtRGh1ckXSAbABQVVfeXFMT2RDbDVhN2Fnd2lBdGlabW5VdEJYc0tseVpuU1JmMTBYZ19neTJWSUY3UUQ1UHQ1S21sOUl5Umh2Z002TGQ4S1dOQ3NPR2xyMGFpT1ByQUJTaHFTdEF6d2ZMdGlIdF90WkJoZ2lVREt5Y2xMZkJUNlFYZk5fWWE4SjhZVUQyaUZ2WnoyakpQZEp4M2FuTnNQc0txdEhJbmJtdzRNem5XUmNqMlRVMDB5V2k?oc=5",
+        "published_at": "Sun, 11 Oct 2026 15:46:50 GMT"
+      },
+      "previous_hash": "6203ec3302b60104a0621b0173ed9807c7208879e6d0c392cc6bab48916dfc79",
+      "hash": "f819c9289d1b28502ad526b6b36c34e09148555a640616487f36530caf68a409"
+    },
+    {
+      "index": 20,
+      "timestamp": "2026-10-15T03:53:03.786418+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 39,
+      "data": {
+        "incident_type": "Flood",
+        "title": "Nepal Floods 2026, Causes, Map, Impact, Areas on Alert in India - Vajiram & Ravi",
+        "location": "India",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "f819c9289d1b28502ad526b6b36c34e09148555a640616487f36530caf68a409",
+      "hash": "6cac4227f8ab0c38ee7941eda7a9cc41e627622e76c39d00125570f25b06ea27"
+    },
+    {
+      "index": 21,
+      "timestamp": "2026-10-15T03:53:03.817826+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 39,
+      "data": {
+        "incident_id": 39,
+        "source_name": "Google News - India",
+        "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wRTFJYm8tVThBbm1oRVNyNXRWcnVFMS1wMzEtWDBLYnBpYzVlODc3VlcyMGM1a1hXbXVpWUNQMkJFSEw1LVkySVBVQXVXUTMxZktaQXFwby1nQmtHLXBNeXhaaUl5QQ?oc=5",
+        "published_at": "Mon, 12 Oct 2026 07:00:00 GMT"
+      },
+      "previous_hash": "6cac4227f8ab0c38ee7941eda7a9cc41e627622e76c39d00125570f25b06ea27",
+      "hash": "9d3d40bcf286d1c75f35d3d2db4b1f1ef8d7c6821aa0a4e499d9d0cf16722624"
+    },
+    {
+      "index": 22,
+      "timestamp": "2026-10-15T03:53:03.879959+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 40,
+      "data": {
+        "incident_type": "Fire",
+        "title": "Three Indians killed in Germany building fire: reports - The Hindu",
+        "location": "India",
+        "severity": "MEDIUM",
+        "confidence": 95,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "9d3d40bcf286d1c75f35d3d2db4b1f1ef8d7c6821aa0a4e499d9d0cf16722624",
+      "hash": "aeabc99ed0230d8b23b5bafb2d13269c59a1bc10062e2c293411419998217bbe"
+    },
+    {
+      "index": 23,
+      "timestamp": "2026-10-15T03:53:03.907047+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 40,
+      "data": {
+        "incident_id": 40,
+        "source_name": "Google News - India",
+        "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOUpMVXFKYkk5eVNqMGNQQU1OU09EVGlxOUttQ3ZBOHdkY2xoRkxSY0NCX2g2OFNGQUs5WHAwVWxpRElkUU1NZEpVNGFwUXhnR1lZS3NQU0xUZDhuZDZIMWJrLVZxVWJLSWFMMHNvRThxY185ZFJSYmt2bjVlR0d4LVhOQkt5bzNZRWF4UEFWVVJ2YURldmZSekVqZE00RnhiTTI0UU1vcVhUSzBkV1V30gG2AUFVX3lxTFAwOUtCNWhoOERDei1tbk9tOER5ZTlIcTBPLXZWMU16NDB3dTFrdGVyeTNaT2l6QTQxVU5GQkxkRjRPZTJOUlRYdC1OUUZmVFA2RjFicFRnenJOa3RQRmplX1RlaGM0RTJpVWtMZU9xdEdhN1dfbDV5MExRWHB4NG02RE5aaGZlenVSazh4TlphV3RSZXhTbVZxazRyZHJmN1dGbXlqajV1cW05YW81NkxfUW1SUlR3?oc=5",
+        "published_at": "Wed, 14 Oct 2026 14:56:21 GMT"
+      },
+      "previous_hash": "aeabc99ed0230d8b23b5bafb2d13269c59a1bc10062e2c293411419998217bbe",
+      "hash": "9dc8f4dfde0b966736d6e1c7530af8df62663fd6402d400b2600bee5044177a3"
+    },
+    {
+      "index": 24,
+      "timestamp": "2026-10-15T03:53:03.951738+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 40,
+      "data": {
+        "incident_id": 40,
+        "source_id": 40,
+        "evidence_type": "impact_indicator",
+        "evidence_text": "Fatalities reported",
+        "confidence": 95
+      },
+      "previous_hash": "9dc8f4dfde0b966736d6e1c7530af8df62663fd6402d400b2600bee5044177a3",
+      "hash": "12ae7d28d144b060144a4b008906f8f5e6441c6320a853ef6fa23441ee19b5ce"
+    },
+    {
+      "index": 25,
+      "timestamp": "2026-10-15T03:53:04.010543+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 41,
+      "data": {
+        "incident_type": "Flood",
+        "title": "As rising waters flood homes and temples, villagers protest India's $87 billion river-linking project - Reuters",
+        "location": "India",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "12ae7d28d144b060144a4b008906f8f5e6441c6320a853ef6fa23441ee19b5ce",
+      "hash": "3bfc181e637cc39543d811dea1c0c9805d28a6c65db17c2ee6e3ef2d2fee289e"
+    },
+    {
+      "index": 26,
+      "timestamp": "2026-10-15T03:53:04.042929+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 41,
+      "data": {
+        "incident_id": 41,
+        "source_name": "Google News - India",
+        "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTElpdjF1UmxmZFZUSnB1c2VCVHVyTlJ0cktqZmNHbmJGVXNsRUx0aUtGNDZuUFBzU3c3VEQ3UXN6M1dkX2hSeTBnOXFIS2hIWTRRSWs5bDBWVUVkSEFQb3ZvVkZUVlFjWVhLOUEwNmgtTDVFV1d5V2hPb1VxYnBodzlyRVVhQl9YMC1wUWgtdkxlSzl2X3ItYjJvQlg2bUZraE1SSDgxVlNSR3ZmOXVjMzdvU3VrS1FQY1FuT3NqZmY5X3NlTDEwdFpkYk4?oc=5",
+        "published_at": "Mon, 12 Oct 2026 01:06:24 GMT"
+      },
+      "previous_hash": "3bfc181e637cc39543d811dea1c0c9805d28a6c65db17c2ee6e3ef2d2fee289e",
+      "hash": "3cc0c8ae56832178c00e63efa3e7e17f8c14718adaae6093354ad7d0a348343f"
+    },
+    {
+      "index": 27,
+      "timestamp": "2026-10-15T03:53:04.107828+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 42,
+      "data": {
+        "incident_type": "General",
+        "title": "Three Indians killed in suspected arson at German residential building: Reports - The New Indian Express",
+        "location": "India",
+        "severity": "MEDIUM",
+        "confidence": 75,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "3cc0c8ae56832178c00e63efa3e7e17f8c14718adaae6093354ad7d0a348343f",
+      "hash": "806f235bfa9953b93ee08298270c341024943621a9a2ff5340c3274afd3c89cf"
+    },
+    {
+      "index": 28,
+      "timestamp": "2026-10-15T03:53:04.140805+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 42,
+      "data": {
+        "incident_id": 42,
+        "source_name": "Google News - India",
+        "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUxJbWFKWnVNSGFuLUhVd2Y5eDN4dFYxU2ViN2VyZ2t1NUZ6NVl2bUYxOHQ5REFPRHRmZXQyZXZ2RU1Zd2hmT1pxU19wRkNmZDRpSWRQTjdWQjk3elRBUWQxaTJ6ODM2cUhZN0Z2X1c5NGhSVzNrM2RPWnh1dnp1NmVzQWZRSDB4eHJHMGRheUY2elliSjBWRUl1TjRGVmZob296ZExyTi1mZTR6RVNUY2ZvQW9SaVBMYXNySTVnS0JFbzNpazdZb9IB1gFBVV95cUxPUjNmaGN0N2ExczliMmpZRjZXRS1QaWc4SXl4Mm1PMUxwdW9wOHQ0b01yQkxtNC1EN2Qzb25CUHktZ245UzNrbXdHM2tWRHNfOWNCUVExcEJTLXo5dXJwcE4wdHFCZ2hXSm4tZDJEX0F2T3VTeHBSdTNqUHllY3QtQjBqUDNDYnR5OVJ1a3h6QWwzVlRkRkdKQUhyaUFyRjQ2aGhncUVJRXUtcVVNelMyLUg5X2RrVS05dTdTRmI1QTJlMGRGQVZyTkw5Zm1BNXRvYWFreTRn?oc=5",
+        "published_at": "Wed, 14 Oct 2026 19:13:25 GMT"
+      },
+      "previous_hash": "806f235bfa9953b93ee08298270c341024943621a9a2ff5340c3274afd3c89cf",
+      "hash": "047db94e0cd530c68d72830173edc8348aced573a5358e6fa3b71a9ccb18c685"
+    },
+    {
+      "index": 29,
+      "timestamp": "2026-10-15T03:53:04.181384+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 42,
+      "data": {
+        "incident_id": 42,
+        "source_id": 42,
+        "evidence_type": "impact_indicator",
+        "evidence_text": "Fatalities reported",
+        "confidence": 75
+      },
+      "previous_hash": "047db94e0cd530c68d72830173edc8348aced573a5358e6fa3b71a9ccb18c685",
+      "hash": "f3025cb779596ef243eae254a666390f2a7f6ab3d3a20e089631d498dd848cea"
+    },
+    {
+      "index": 30,
+      "timestamp": "2026-10-15T03:53:04.242040+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 43,
+      "data": {
+        "incident_type": "Fire",
+        "title": "IndiGo flight diverted after power bank fire: See the video - Mashable",
+        "location": "Unknown",
+        "severity": "LOW",
+        "confidence": 65,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "f3025cb779596ef243eae254a666390f2a7f6ab3d3a20e089631d498dd848cea",
+      "hash": "69a753dae77bc09e61b9f9e575d43a6bd0e9dc507bf3e15045d7278f622a57e1"
+    },
+    {
+      "index": 31,
+      "timestamp": "2026-10-15T03:53:04.268492+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 43,
+      "data": {
+        "incident_id": 43,
+        "source_name": "Google News - India",
+        "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JZ2c1TDljNVJzWk1yaHB6b2oyTklxMjBCekFUeS1TMHd3aWtaclhnajQ0Zm9TVXd1QmllcGwxQ0lXOVNlZlB5NUlCdGVuTzl1a056QnlSQkt6aFZxMGwwUWJQTVpMYUtzNDdYR2xLQmFiZ0VpT1ozbA?oc=5",
+        "published_at": "Tue, 13 Oct 2026 22:27:33 GMT"
+      },
+      "previous_hash": "69a753dae77bc09e61b9f9e575d43a6bd0e9dc507bf3e15045d7278f622a57e1",
+      "hash": "6ec968dd8bc680fac9634206d4263612d90a8a1acb9866f0b063e56f3dae762d"
+    },
+    {
+      "index": 32,
+      "timestamp": "2026-10-15T03:53:04.324648+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 44,
+      "data": {
+        "incident_type": "Cyclone",
+        "title": "IMD Dedicates Cyclone Warning and Marine Weather Services Decision Support System to the Nation on 12th October, 2026 - Press Information Bureau",
+        "location": "Unknown",
+        "severity": "LOW",
+        "confidence": 65,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "6ec968dd8bc680fac9634206d4263612d90a8a1acb9866f0b063e56f3dae762d",
+      "hash": "766a6f888618656c3e60e64460a4a47a86f7fe4bb621513165073310d3a0ef91"
+    },
+    {
+      "index": 33,
+      "timestamp": "2026-10-15T03:53:04.370958+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 44,
+      "data": {
+        "incident_id": 44,
+        "source_name": "Google News - India",
+        "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NWHFOTVlrSHhlUTlzLUNoc0RiaEVzVmJqZkFCVXVfai1Kc2IwMHNoOWVac1B1U21MUTJneXJlVy1rdUxVSDZ6Q3JUYkNLd2l6ZTRrZTBUbllnTDRXLTNyNGFvUTV2RGZvbEVSbTFpaDhHbTVRQ0lhc3VFcw?oc=5",
+        "published_at": "Mon, 12 Oct 2026 16:51:00 GMT"
+      },
+      "previous_hash": "766a6f888618656c3e60e64460a4a47a86f7fe4bb621513165073310d3a0ef91",
+      "hash": "66928d52d9ca7638f250ea68ca7a31dbdf71dbd6fa648b95a480074773d10459"
+    },
+    {
+      "index": 34,
+      "timestamp": "2026-10-15T03:53:04.465089+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 45,
+      "data": {
+        "incident_type": "Fire",
+        "title": "2 women killed as fire breaks out in Nalasopara building | Mumbai news - Hindustan Times",
+        "location": "Mumbai",
+        "severity": "MEDIUM",
+        "confidence": 95,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "66928d52d9ca7638f250ea68ca7a31dbdf71dbd6fa648b95a480074773d10459",
+      "hash": "d2ba00a96cc10713947e3c88504f92e42758482a93e94008bdc1cd1c869ddabc"
+    },
+    {
+      "index": 35,
+      "timestamp": "2026-10-15T03:53:04.497564+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 45,
+      "data": {
+        "incident_id": 45,
+        "source_name": "Google News - Mumbai",
+        "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUXYwNzFrUnZUZVlwc1I2aFcyODVDZWFYY3NfamQ1TzUyemVvd3hhWHVSZ04tMUhUdm9oS1VMZHJ1SldQb0hLTko4VFdHbmZnN2dscXU0aFo4bTBnQ1ZSd0JrRmZxWFh6dU45MVdlTE9rSklMQWdNcElPVm1yaTZRa2RlbWU2R1BWTjhnX2kzdnJIb1Z5UDRjR3JUbHRDZ09lQWpnbGZBUTNKaExtU1UxU2Z5VE1YWFBfRFpYNUtSeHhab1BkU1HSAcsBQVVfeXFMTld4MXllR3g4UDZZV1ZCOWtuOU5mOWw3dVFwLXdiOXFLMFZTeG9ZTDQ0dXZhdDNrOElxb0VYUEZJdW50Y0o0WjBIZEtqZFRUWncxbWhfSThRLUI4Qk90dVFQaFhlTkNWUW1Oc2ozc0hkTTcxejBfa2lfTV81alUwYU1ULXBDTUdldnk3TnBEYmJLUXVNeGZHbWpORy1UbzUxZDQyRDc0X1o1RnIwdGdPWUlGb2VsSjFBOHYwYW0wbmtRSEVKamdhYmxGWjg?oc=5",
+        "published_at": "Thu, 15 Oct 2026 02:25:20 GMT"
+      },
+      "previous_hash": "d2ba00a96cc10713947e3c88504f92e42758482a93e94008bdc1cd1c869ddabc",
+      "hash": "793806000ceab2f8cee2ebc53e05fdda860515d35e3d9f2e8e56f80624d34cb0"
+    },
+    {
+      "index": 36,
+      "timestamp": "2026-10-15T03:53:04.549577+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 45,
+      "data": {
+        "incident_id": 45,
+        "source_id": 45,
+        "evidence_type": "impact_indicator",
+        "evidence_text": "Fatalities reported",
+        "confidence": 95
+      },
+      "previous_hash": "793806000ceab2f8cee2ebc53e05fdda860515d35e3d9f2e8e56f80624d34cb0",
+      "hash": "0dd3a6ccfcf78706b8b9be4c329176dda5620a41b19bb4bb25440121d5a88d0c"
+    },
+    {
+      "index": 37,
+      "timestamp": "2026-10-15T03:53:04.633084+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 46,
+      "data": {
+        "incident_type": "Fire",
+        "title": "Nurse helps rescue residents trapped in Nalasopara building fire - The Times of India",
+        "location": "India",
+        "severity": "LOW",
+        "confidence": 95,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "0dd3a6ccfcf78706b8b9be4c329176dda5620a41b19bb4bb25440121d5a88d0c",
+      "hash": "cd0dd0573a23ccd592ebd4762de756739eabac0e2af15c85caf66f8bb319a85a"
+    },
+    {
+      "index": 38,
+      "timestamp": "2026-10-15T03:53:04.698605+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 46,
+      "data": {
+        "incident_id": 46,
+        "source_name": "Google News - Mumbai",
+        "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZm43TXNvSlVxXy1uenJsSmtfSXhRSk5PZTdaX3pFMENFZ2RHeEZmWEdUZ19SMGJxTDJtblQyMUZxVkM3SEhGWk5vSWZGSE9lY2FnOHVPQy16eVZmZDY4N0F1TDZTZkNlc1NoVlhoeGZUbWhPUTJMcXFva3QtRTRFWERZcVljUnZ4cDZnYU10a1BDZG9mcVIzMW5mNDNGbzN2dUczZW5HelY4YzdGS0szdnhjT1lTZEx4WGxmdDNXNHJYdGE1b1BuX013RFluMTJBVy1vMtIB2gFBVV95cUxQSUZWMWJLWUtyOWVPQW1Db3BVcWdKTFp3SUNtWkkzWnpJYVFfSjBJejNwTFlqUEdzaGFGQWJtV2xHaFlzTVM3YmtoZ3Z6NWx6M2twTk83bE1oUWtpNmJJandUUnJPUURCQVhnQ2hLOEp5Y1FRRzZKRFlpZUlUaFRqVDRXS0xiZzNINE5pUGQ2dENaSUNEOWw1UFU0U3BrODlWNWFuSExueXV0SXM3WTdUVlpRTlFJYTZkcXpMNmRnaUsteWtJMU0td2tWd1cyT2lIT2QzbGExby1IUQ?oc=5",
+        "published_at": "Wed, 14 Oct 2026 16:23:00 GMT"
+      },
+      "previous_hash": "cd0dd0573a23ccd592ebd4762de756739eabac0e2af15c85caf66f8bb319a85a",
+      "hash": "067715253a941ceb6dddb9498383ee5bf4783890f51830c42af7fc14f57caa19"
+    },
+    {
+      "index": 39,
+      "timestamp": "2026-10-15T03:53:04.746267+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 46,
+      "data": {
+        "incident_id": 46,
+        "source_id": 46,
+        "evidence_type": "impact_indicator",
+        "evidence_text": "Emergency response",
+        "confidence": 95
+      },
+      "previous_hash": "067715253a941ceb6dddb9498383ee5bf4783890f51830c42af7fc14f57caa19",
+      "hash": "f739362f65a3bb13e52c3b04a4bebbd6e468d0638bdceeb1dcb40a4001bd4230"
+    },
+    {
+      "index": 40,
+      "timestamp": "2026-10-15T03:53:04.813487+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 47,
+      "data": {
+        "incident_type": "Fire",
+        "title": "Fire Breaks Out At ONGC Oil Platform Off Mumbai Coast, No Injuries - Deccan Chronicle",
+        "location": "Mumbai",
+        "severity": "LOW",
+        "confidence": 95,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "f739362f65a3bb13e52c3b04a4bebbd6e468d0638bdceeb1dcb40a4001bd4230",
+      "hash": "9fe1587c895fb2efae53ca08d5821fb9592c17b35dba3ffe3fe869574673deba"
+    },
+    {
+      "index": 41,
+      "timestamp": "2026-10-15T03:53:04.843686+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 47,
+      "data": {
+        "incident_id": 47,
+        "source_name": "Google News - Mumbai",
+        "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGc5REhZYUhxTlNuTHJrNVJORC1DMGZGTEdPeGRTTW5UMDJUQWE4MDdEdnFldVVyUFJ1eS1RbWRqYzllTUtjbVNYREJXUTcxdmhFcWxSd3A5bENLQldMcmxneUFBdzRCTVd2NkV6djkyR19QSjZLNmRlR0J2QUpzNmlzY2YwQXBSenF3bnJ0SkpRZE5fOTlkTHNocmhyOVFFMV9JRHBib2MtVFR2R3NuMDJR0gG3AUFVX3lxTE1OamltMXE3UlQyUkdybU1RbHgwSXVPWG5GczRRZ0g5VVhucUZGempMR2cySE5yaWp6TWZxT3B0QXRFRGh4bElqdzZIcXQxYmJhellzQUFfZlA1M3VUbkp4RExkVjZSTFFodFN0ZzlndFNJRXBnUzEzX0g2Ym5IZXdvTXUtNnZiMm4xMmdjNmFuOGh2V0p4dHdWbWZUZm14UjdtbExKOXlHa1lSV18yaFZWY3BCOFRmUQ?oc=5",
+        "published_at": "Tue, 13 Oct 2026 11:47:52 GMT"
+      },
+      "previous_hash": "9fe1587c895fb2efae53ca08d5821fb9592c17b35dba3ffe3fe869574673deba",
+      "hash": "0a9eec33f6b858b3a5fc8212c4940e1de97d18e571d74b6ed42ed3869c9c8194"
+    },
+    {
+      "index": 42,
+      "timestamp": "2026-10-15T03:53:04.892507+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 47,
+      "data": {
+        "incident_id": 47,
+        "source_id": 47,
+        "evidence_type": "impact_indicator",
+        "evidence_text": "Injuries reported",
+        "confidence": 95
+      },
+      "previous_hash": "0a9eec33f6b858b3a5fc8212c4940e1de97d18e571d74b6ed42ed3869c9c8194",
+      "hash": "7b6f6ebe8d57522869c84142abec907353fb67c4313ae0edd1e518dda347194b"
+    },
+    {
+      "index": 43,
+      "timestamp": "2026-10-15T03:53:04.958432+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 48,
+      "data": {
+        "incident_type": "Fire",
+        "title": "Fire breaks out at ONGC oil platform off Mumbai coast - Rediff",
+        "location": "Mumbai",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "7b6f6ebe8d57522869c84142abec907353fb67c4313ae0edd1e518dda347194b",
+      "hash": "5d4c081efe15786fa5fa5c67947412d00ca7b80928f52ebf6ed3c7cd4719b6fd"
+    },
+    {
+      "index": 44,
+      "timestamp": "2026-10-15T03:53:04.983253+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 48,
+      "data": {
+        "incident_id": 48,
+        "source_name": "Google News - Mumbai",
+        "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX3NVUUZURjJBYUNENWhvTkNselhPek0yRTVSc3JDTFZMbHFBTndLMURCeDViM3gxVlZNMWtVWktYSWRGSFdGZWY5dzcwbUZ5WG1fLUJSbEI4My01eXVxemZodklvb1NXY3dJNmNKVk1BS2w1akEzNUJjaUtackVVRHg1Y2JYajFpRm1VVDhicGNYWlpuN3FDWWpqZ0czSkM5Qktz0gGmAUFVX3lxTE5jWEx2a3NmWjJSb1VhcVJSU01zYWM4NXB2SFlsSWpjejJaQVh1QWxtNHpkX1Q1Nlk0WnMta2dCYlVKZExsWktNYnlaQUJvLTFwRUZ1d1diQ0REUmNJMEwwR1BhUXdIZjFjQ2xhcDFCMzNXRE9TOXVSQjlSbVdOamRIMXRBMUtUZVdhbVlTYzBuYjFRaEtmanVLa2pHb3dtdDNGUDA3b1E?oc=5",
+        "published_at": "Tue, 13 Oct 2026 11:14:58 GMT"
+      },
+      "previous_hash": "5d4c081efe15786fa5fa5c67947412d00ca7b80928f52ebf6ed3c7cd4719b6fd",
+      "hash": "61a253193dd76ff4b807293c4f0f63fa2db3d8796104c92a03a60e466c08b294"
+    },
+    {
+      "index": 45,
+      "timestamp": "2026-10-15T03:53:05.042373+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 49,
+      "data": {
+        "incident_type": "Fire",
+        "title": "Mumbai Fire Incident: 2 Women Die in Massive Blaze At High Rise in Nalasopara East - Mumbai Live",
+        "location": "Mumbai",
+        "severity": "MEDIUM",
+        "confidence": 95,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "61a253193dd76ff4b807293c4f0f63fa2db3d8796104c92a03a60e466c08b294",
+      "hash": "5d405fa458084a7f857ed11460de66a730c34be5581fa27da4b870d84746c4a7"
+    },
+    {
+      "index": 46,
+      "timestamp": "2026-10-15T03:53:05.073544+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 49,
+      "data": {
+        "incident_id": 49,
+        "source_name": "Google News - Mumbai",
+        "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORF9LeXV1TEN4SVByNnd1czdzU1hPbkJkRFVac0dNZmxtTDBGLXNCWTEzT0M1ZUNaRzhkQ05MN2VOTXVSQWhlWFFDWkJ2RDVfWlhYWXl6a3NfS2tRMWNYZVZpTmIzd21ZbUU1Y2g1aXdvRkxNUlpxVEFDSEFqRHdJcGx0cTY0X2U1cjFBdmRWMENqdVhnQ0NyZk5vVXE2U2x1NWMzM0EtUXMtdVFQ0gGsAUFVX3lxTE5EX0t5dXVMQ3hJUHI2d3VzN3NTWE9uQmREVVpzR01mbG1MMEYtc0JZMTNPQzVlQ1pHOGRDTkw3ZU5NdVJBaGVYUUNaQnZENV9aWFhZeXprc19La1ExY1hlVmlOYjN3bVltRTVjaDVpd29GTE1SWnFUQUNIQWpEd0lwbHRxNjRfZTVyMUF2ZFYwQ2p1WGdDQ3JmTm9VcTZTbHU1YzMzQS1Rcy11UVA?oc=5",
+        "published_at": "Wed, 14 Oct 2026 08:22:53 GMT"
+      },
+      "previous_hash": "5d405fa458084a7f857ed11460de66a730c34be5581fa27da4b870d84746c4a7",
+      "hash": "34875d8a9e1bec257e41531ace3314926064ae16d2b7fb706043c135b2090f18"
+    },
+    {
+      "index": 47,
+      "timestamp": "2026-10-15T03:53:05.125413+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 49,
+      "data": {
+        "incident_id": 49,
+        "source_id": 49,
+        "evidence_type": "impact_indicator",
+        "evidence_text": "Severe conditions",
+        "confidence": 95
+      },
+      "previous_hash": "34875d8a9e1bec257e41531ace3314926064ae16d2b7fb706043c135b2090f18",
+      "hash": "33d477f7e3b71a6d2a86087a1f77031cdbf5ad9ca0c2fef7eb7cca321e477b63"
+    },
+    {
+      "index": 48,
+      "timestamp": "2026-10-15T03:53:05.184366+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 50,
+      "data": {
+        "incident_type": "General",
+        "title": "Mumbai News LIVE Updates: Mumbai and Konkan continue to experience hot weather - Mid-Day",
+        "location": "Mumbai",
+        "severity": "LOW",
+        "confidence": 65,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "33d477f7e3b71a6d2a86087a1f77031cdbf5ad9ca0c2fef7eb7cca321e477b63",
+      "hash": "8f8fc0f5b22279dbec48e37bae996a9511fe058107bcf4380aad7fbcb99eb46e"
+    },
+    {
+      "index": 49,
+      "timestamp": "2026-10-15T03:53:05.220183+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 50,
+      "data": {
+        "incident_id": 50,
+        "source_name": "Google News - Mumbai",
+        "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPV1owYUtMM1Y0VXhOd0g0WWdGb1dJTl9fY2NIQzdhbm5QNWNRSzZkbExfLXdIRE9LSmMtOC1ia0J4alZic0RoTzM1amJZUEtneE1BWFdGSkNQTVJiYWNQMnlJc1VWZHRnbGJZQlg5UWU2dVVUd1lFZjg2ekZ6b0JFMlAtY2dyVGROY05uRS1ydVBYdTJuR2NCc3ZaUjRKS2lsZG5GV1Ffci16c2o2OWw2Rm1CaVhRb3drMEp0RHM4bGt0OXg5ZWRFU3VDOURfXzk5OGczdUx5U1cyZlBLc1Nic19NWU1hMXR4dDRjQ3ZMa1NRemhVWlVaY0pOd2F4Rmltb0HSAYcCQVVfeXFMTVhNcU45THp4ZHlFdm9UUndlSmRJcE95NnB5UjhkaGFLOVBvUVhsNm1BbzdVMGI4TzJyWlN3cVI1TzREZ0h1RzBqSXNjZDYtUlNvQzV5dnFuX3JWSTItVkg3bXNRdVdUcnptMm1TVURXdnhDVlNubHdMT1VYY0xrWlpFcjZHYmRQTUREMS1NdDZPVUNmc1RoWllTNE85WVhSMkhYMlcyMEl6SWI5Y2pwN0htQ000azZxUVZmY1BrMVo1YlJlLTh6TlB3YThhRHpvQ3A2TzdSb0tTNkowMzJKMnppTjZlcEo2STl1YlFNamxfUHFDNWJGal94Q3dRT2VMVXlZT1NIWm8?oc=5",
+        "published_at": "Wed, 14 Oct 2026 16:30:00 GMT"
+      },
+      "previous_hash": "8f8fc0f5b22279dbec48e37bae996a9511fe058107bcf4380aad7fbcb99eb46e",
+      "hash": "54e537204c18c7ca1ea66a3303a331c76b7362305e6578699fe9dc98d8583ddd"
+    },
+    {
+      "index": 50,
+      "timestamp": "2026-10-15T03:53:05.280177+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 51,
+      "data": {
+        "incident_type": "Accident",
+        "title": "Robin Singh on Mumbai Indians: ‘You Don’t Win Five Times by Accident’ - Revsportz",
+        "location": "Mumbai",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "54e537204c18c7ca1ea66a3303a331c76b7362305e6578699fe9dc98d8583ddd",
+      "hash": "35b38452a84ecb8b25e42c636c32f4e642e8ae239b31d00137b2d1fb731c5756"
+    },
+    {
+      "index": 51,
+      "timestamp": "2026-10-15T03:53:05.309449+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 51,
+      "data": {
+        "incident_id": 51,
+        "source_name": "Google News - Mumbai",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYnZvWnNpeFhHYUY2cW45QWJvMFo0QWhGU0p6NnowM3FNS0hkZUwzTzQ5WFdTaDRrVEJLUlM4Z3NZQkxnOUZVbFdlaFk5OWgwdnZ2MC1NWHlEcGJ3ZENybS0yMlNhcWMzMGdvcXlRVm1QNXRLMS11TmVzemgzLUVZZWd3eFhXZEd6cXBFN3RRZHDSAZgBQVVfeXFMUEtQZEpUTW1QZWRja3N0T0tURHVPX01hMnNmSl9qcEJ5Z3hyX1NjTUNfUnVhZTNnLVo3bDRMX2FJajdSdDlIdzBSanRSaHpIRVB4bmhrYnVsYjB2NEplSUw2TW50VTRCaXNic1JFR3NjUElWbFZ1UTlzVGxrOGhYc0t2cmJhNmdOWFlFaWtueWh2SXl2cDJ4Ung?oc=5",
+        "published_at": "Tue, 13 Oct 2026 09:02:34 GMT"
+      },
+      "previous_hash": "35b38452a84ecb8b25e42c636c32f4e642e8ae239b31d00137b2d1fb731c5756",
+      "hash": "e3b0f2d6d498514dfbb9f6d7311bc7396c7a3b7e4bd4811496e2b1efbe11c2a4"
+    },
+    {
+      "index": 52,
+      "timestamp": "2026-10-15T03:53:05.383416+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 52,
+      "data": {
+        "incident_type": "Accident",
+        "title": "BMW That Killed 3 In Mumbai Crash Was In Another Accident. Man Shares Video - NDTV",
+        "location": "Mumbai",
+        "severity": "MEDIUM",
+        "confidence": 95,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "e3b0f2d6d498514dfbb9f6d7311bc7396c7a3b7e4bd4811496e2b1efbe11c2a4",
+      "hash": "50c8e568c2a2d09c2906ce9858217e886dd0473ff8369ba9a1d9854278ee204c"
+    },
+    {
+      "index": 53,
+      "timestamp": "2026-10-15T03:53:05.436100+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 52,
+      "data": {
+        "incident_id": 52,
+        "source_name": "Google News - Mumbai",
+        "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeUNqMEowbjZVaTQ4Um5IS1BtYzA2S1QxZDgzZmdsMnd3UkpGd1BwMU95VjRtZDFKOHpxWV9LSHlNbms0R0ZxWVZmUFBoU3puSG9pZ3VqdnMxZWhLQ2tNeWhfUl9VRlM3OFRYVXdEWUFaZXhLbHk5WkQ5MkR5b2NaRm5LSnZmMVE1TS1DU0VuRDZ0a0RlcmdoWmxsa0txeTVRMHd4emlBVlFZdWh4aHY0Y3ZuUDV1RnPSAb8BQVVfeXFMUF9lX0dJSWhrTVEtWUd6R2JFMjZqT0U0VkYtdlZQcU5XSE1ta1d4NW5wUVdCZ1JBS0xHWjBHV3E3eUlNR0xXX3p0QUl1aFM2ckhDbW9aQTY0LUltUEhpeVlTWmI2WTFpTTIwN2Zvdjg0Uk5vMlduRGJ5bVptWEx4NHo3aFQzSVMzUjNrR3FnODhiWkNQM1ZydmxlQjlkTmVnOXV1NnNBZEpoYXFzbU1RRU1QYWJGdmU1WW52Vk05RTg?oc=5",
+        "published_at": "Mon, 21 Sep 2026 07:00:00 GMT"
+      },
+      "previous_hash": "50c8e568c2a2d09c2906ce9858217e886dd0473ff8369ba9a1d9854278ee204c",
+      "hash": "4d93702aaf8e50fc2c595ddb5c4bc5bcab4e61a6a21847b2f4dd54485ffcaa5b"
+    },
+    {
+      "index": 54,
+      "timestamp": "2026-10-15T03:53:05.515383+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 52,
+      "data": {
+        "incident_id": 52,
+        "source_id": 52,
+        "evidence_type": "impact_indicator",
+        "evidence_text": "Fatalities reported",
+        "confidence": 95
+      },
+      "previous_hash": "4d93702aaf8e50fc2c595ddb5c4bc5bcab4e61a6a21847b2f4dd54485ffcaa5b",
+      "hash": "d2e94a38baa51488ef6d38731019ad36389e4df3e55395e43a63bde033a15a14"
+    },
+    {
+      "index": 55,
+      "timestamp": "2026-10-15T03:53:05.549279+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 52,
+      "data": {
+        "incident_id": 52,
+        "source_id": 52,
+        "evidence_type": "fatalities",
+        "value": 3,
+        "confidence": 95
+      },
+      "previous_hash": "d2e94a38baa51488ef6d38731019ad36389e4df3e55395e43a63bde033a15a14",
+      "hash": "0fb526b1ec7b51c843f1c8ae4498d27fb7ebad72f3805be5ef98587b2262eef5"
+    },
+    {
+      "index": 56,
+      "timestamp": "2026-10-15T03:53:05.617675+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 53,
+      "data": {
+        "incident_type": "Fire",
+        "title": "2 women dead as fire breaks out in 14-storey Imperial Heritage building in Nalasopara, over 25 rescued - The Times of India",
+        "location": "India",
+        "severity": "MEDIUM",
+        "confidence": 95,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "0fb526b1ec7b51c843f1c8ae4498d27fb7ebad72f3805be5ef98587b2262eef5",
+      "hash": "aa2e046b6c0bbdff8703d89c16f7b0e4cb2ad05e0978481b02b2d63750aec895"
+    },
+    {
+      "index": 57,
+      "timestamp": "2026-10-15T03:53:05.644251+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 53,
+      "data": {
+        "incident_id": 53,
+        "source_name": "Google News - Mumbai",
+        "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUDZ1NFBKcWt4UzYyLWh6bmtNaVZGcDljTkdySlJWdDFzc2VJd1pBa0RQYjViR3czLXZmejdldmpudE5ua0tGQ0MyU0lHWnVLNzNtYkl0ekh0THRYV2VGb0RGbkhwRVJOYlRZYW9kck9uNnpGSi1fTFdORGpDOWMtTmRiNU9mZktxeldIQVBNMWZiMkhmcHlubThZWGs4NGpTTjNfT2NHM0hGT2FId0tpTmtXdU5WYzc2aEtjaXhsNkN5eGo1dHJLaGtSQW1KSFQ1WHJxdTJTbzV4ZklJekpzS3o0eExRejk4ZjI2bkZycXJSbDNKRGJ4SkhlOGrSAYICQVVfeXFMT1E0TEdfUHJIMXFMcEtKX1cxOHZyVjh4anZ2T2tPdjdObGkyR2lZZXg0UEdpdnBxU1RHMUdYRlFKUXpaSDNaLXhBdTZzU3FoSTNSLXhrb0VtSGNaVDJQeDQ2N19xQmRZZ2VtdHJxNWZoTFFkYXFiejUyS0t1Y25wZVRNODZVZHRfY1ZxdEF4NDJmVmxTNnd3U3hKUHlaRk1fRVc4cmhlMW1PejItcE1IZ0RwREV5dDhrNHl3QlVDX3B1OVNXVFNrTDlmbGxyR0xPN29OT05zMWZ4dF95Qm1nYWQwTVFqXzdXdWM0YU5vYl83dlJFODlsY3FSa1RjZ09VRmZn?oc=5",
+        "published_at": "Wed, 14 Oct 2026 02:52:00 GMT"
+      },
+      "previous_hash": "aa2e046b6c0bbdff8703d89c16f7b0e4cb2ad05e0978481b02b2d63750aec895",
+      "hash": "65ff128b2ed0298b65e40787f5bfe8124d78e82f9369d32d8c5f9a6c49b736a8"
+    },
+    {
+      "index": 58,
+      "timestamp": "2026-10-15T03:53:05.704021+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 53,
+      "data": {
+        "incident_id": 53,
+        "source_id": 53,
+        "evidence_type": "impact_indicator",
+        "evidence_text": "Fatalities reported",
+        "confidence": 95
+      },
+      "previous_hash": "65ff128b2ed0298b65e40787f5bfe8124d78e82f9369d32d8c5f9a6c49b736a8",
+      "hash": "ccddebdd532b37282475a51ab0e89bccdd4cccebc050824c3680756694da8f82"
+    },
+    {
+      "index": 59,
+      "timestamp": "2026-10-15T03:53:05.732883+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 53,
+      "data": {
+        "incident_id": 53,
+        "source_id": 53,
+        "evidence_type": "impact_indicator",
+        "evidence_text": "Emergency response",
+        "confidence": 95
+      },
+      "previous_hash": "ccddebdd532b37282475a51ab0e89bccdd4cccebc050824c3680756694da8f82",
+      "hash": "1582effb7835e1bfb23ccf5f8df7cf70573c90e1be06ef88d5ea89be66b21ef2"
+    },
+    {
+      "index": 60,
+      "timestamp": "2026-10-15T03:53:05.786073+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 54,
+      "data": {
+        "incident_type": "Cyber Crime",
+        "title": "Now, an electoral roll cyber scam rocks Maharashtra - The Hindu",
+        "location": "Maharashtra",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "1582effb7835e1bfb23ccf5f8df7cf70573c90e1be06ef88d5ea89be66b21ef2",
+      "hash": "67372875627087f60cd893b4cb4ca418f4d6b98a94439b4abf91cd36e8b5f809"
+    },
+    {
+      "index": 61,
+      "timestamp": "2026-10-15T03:53:05.825057+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 54,
+      "data": {
+        "incident_id": 54,
+        "source_name": "Google News - Cyber Crime",
+        "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY2NCZTJsNVk4OFV0VkM0UHdod01fTHJDWnF1d2l4SWxVWlNCVUtucDhMUDdFVENRT0Y5blBsNHFTMmFMYzdJTGlJcjlPVlVyTmRmNlNkdmpTRC1QQ2JEZjVYcWMwYWRBOV9DZDZtXzZUWkVuZDhxS2pkdnZqcVB4QmhQVVZuamZIYVRUUFlFdXNGejRNTDdzbVNlN09KbFNsLUZVdURXTFlSWjlUVExnell0TVBnMlNnU1pCWTlVdTFWVmlaQmx6bXlFMHRtVURjWG51ZllESllMNHNnbTA3dG92VkNhNWQ2X1dZ0gHyAUFVX3lxTE95RDRnUUw3WXpVX19jaFotcnZLOUFYR0l6SG5UZE80a1ZaNHVZd2hBTXl0cnJiUUtpTzBvcVRuZThCTGwxS0F2Y3hOUUl3aGhZZGp1QXhPbmwyT1lDVFlGUzRzNEthWHNUdk9pZVZjVGNQTzJNR2QySTFQbU5vNk1RY1Vxc0h5TWxTYUZwY2FndTZBWXFFZk52akRUUTFERDdRZVlicVFUUUpNYVFoQ2NLSF9WLVFiQi1nWlFSMFZubUZMcFZxUlYwWmZ2eVlHbWFiRXRPRHFhNnYtbV9HNnJ6YWg1TE5Cak1mNk1yNlR6WmNR?oc=5",
+        "published_at": "Tue, 13 Oct 2026 05:48:18 GMT"
+      },
+      "previous_hash": "67372875627087f60cd893b4cb4ca418f4d6b98a94439b4abf91cd36e8b5f809",
+      "hash": "699391f943514f6fefc84ad5812f3e1e1661f43ac6cce5e71c317771be38113c"
+    },
+    {
+      "index": 62,
+      "timestamp": "2026-10-15T03:53:05.876802+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 55,
+      "data": {
+        "incident_type": "Cyber Crime",
+        "title": "Safeguarding Women and Children Online, The Cyber Crime Prevention Scheme (CCPWC) Scheme, 2018. - IMPRI Impact and Policy Research Institute",
+        "location": "Unknown",
+        "severity": "LOW",
+        "confidence": 65,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "699391f943514f6fefc84ad5812f3e1e1661f43ac6cce5e71c317771be38113c",
+      "hash": "267bb4f5e75b5f3d7046f8701e1d3bb493d280df1b43132cef0806db550d2102"
+    },
+    {
+      "index": 63,
+      "timestamp": "2026-10-15T03:53:05.916349+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 55,
+      "data": {
+        "incident_id": 55,
+        "source_name": "Google News - Cyber Crime",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85SWFJWnloaHczbXBkS3JRZmJsTGFJaXowNHA4NFhIbUR4Q3VrNjQyWUJ2R0pwN0wxLTNSVVVqakFIMzdkdUo5N2tKbjJ5MkkxTnR6UjlCMmdsVjQwamJxNXotOWZVdndZQ0E?oc=5",
+        "published_at": "Mon, 12 Oct 2026 11:54:54 GMT"
+      },
+      "previous_hash": "267bb4f5e75b5f3d7046f8701e1d3bb493d280df1b43132cef0806db550d2102",
+      "hash": "71259b21e6c9a67df296477fd19f5cd527b20df0e2c984e511bce950f2a1ab0a"
+    },
+    {
+      "index": 64,
+      "timestamp": "2026-10-15T03:53:05.981587+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 56,
+      "data": {
+        "incident_type": "Cyber Crime",
+        "title": "How 12 young men turned the wheels of a multi-crore scam from a luxury Goa villa - The Indian Express",
+        "location": "India",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "71259b21e6c9a67df296477fd19f5cd527b20df0e2c984e511bce950f2a1ab0a",
+      "hash": "a0c149ce03a09165badb2e0ed9db212c323d888be40c9cd7e988299b25c63c9a"
+    },
+    {
+      "index": 65,
+      "timestamp": "2026-10-15T03:53:06.014319+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 56,
+      "data": {
+        "incident_id": 56,
+        "source_name": "Google News - Cyber Crime",
+        "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTEVfRWtzME5mTk1LTG9Vc0NjaldpTE52blczelhWOHFRNks2d1VyOVhTNUdraXZBaXQ3T2dxLXMwazRGajAxZ3dxWXFhbFRLcy0wMjhuS2RseFo5LUlsdmRhUGZJVUg4enh0M1NycUtZTmZZWnYyd09CeTUzMjhCZ3RtQlZFaHlWclBzRC1QYnowZmZOY05IV05waFVIM0xyckNTcFJwdEkxZGRlbVdacm41TnNGRTVRS1FINGZsOGQ4aTRicFF3ekJoQWx1OG9oak1NVklGb0xkc3ZUS3E2YdIB5wFBVV95cUxOX3pwZTkxM1lDYl9laUc2QUJUMjRra2k0TEZjcFNQaDBBRDRBYlkxbTdpa0lPbXZpTUt3ZmVhNjU0ZGcyYzl2ZE9uZXc4a25wcEdqVkQ3el8tNWtJVjM0RmFsM3hvZmI4U2I3eHdnbktxZFZLc0txYkw0cUpIQmIzcXZ0UlpPeWNCR2k1U1RQMkM0bzY0NDBubkZtYVFlS0NQZjd2aTl1UlBmWWZDQWtibjlPQXAwaFdONEZjS2hneEdfd2hRdzRuUkVvbnl3OHU4TUJaMjd6MkpmQk1NaWhkWDZ6bVBzUjg?oc=5",
+        "published_at": "Wed, 14 Oct 2026 01:30:26 GMT"
+      },
+      "previous_hash": "a0c149ce03a09165badb2e0ed9db212c323d888be40c9cd7e988299b25c63c9a",
+      "hash": "92eaee8b1ac0c7df7910007867b75c1b1c9f87bc1659a54148bde9cb8b4f7352"
+    },
+    {
+      "index": 66,
+      "timestamp": "2026-10-15T03:53:06.115297+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 57,
+      "data": {
+        "incident_type": "Cyber Crime",
+        "title": "Cyber Alert: Today’s Biggest Cyber Crime Stories Shaking India – 14 th October - The420.in",
+        "location": "India",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "92eaee8b1ac0c7df7910007867b75c1b1c9f87bc1659a54148bde9cb8b4f7352",
+      "hash": "1920120a4c1d607788974b0f3b2968882de1bfc64c10ae0bf8bdd1d516279a67"
+    },
+    {
+      "index": 67,
+      "timestamp": "2026-10-15T03:53:06.170153+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 57,
+      "data": {
+        "incident_id": 57,
+        "source_name": "Google News - Cyber Crime",
+        "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTURFVi12UjZCczhYYW1renhzODBmZ2JWa0U3UE9fRk5aVU5KZDE4Y2JuVklLR2lyR2w5ZGdDUEpTTzEwMFY1TzZMUFk2NmU0YVdkdllrMThtcWtVUU9vb19WUXFoRGtaM2Y1Slo2dGtaQnhKOFpKUGFZQmE4SVZTV085cDh2U00zdmk0NmIxUQ?oc=5",
+        "published_at": "Wed, 14 Oct 2026 04:02:11 GMT"
+      },
+      "previous_hash": "1920120a4c1d607788974b0f3b2968882de1bfc64c10ae0bf8bdd1d516279a67",
+      "hash": "df522473f533b19916a4c3d6223321638288d3329e3889608e515cc4cb3792bf"
+    },
+    {
+      "index": 68,
+      "timestamp": "2026-10-15T03:53:06.317119+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 58,
+      "data": {
+        "incident_type": "Cyber Crime",
+        "title": "Rs 3 crore scam, 2 elderly victims: How Maharashtra Cyber rescued Delhi woman - India Today",
+        "location": "Delhi",
+        "severity": "LOW",
+        "confidence": 95,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "df522473f533b19916a4c3d6223321638288d3329e3889608e515cc4cb3792bf",
+      "hash": "4a8c2173535e5ef9f2638673047e741e93ade9f2cf487caf9b778409d648faad"
+    },
+    {
+      "index": 69,
+      "timestamp": "2026-10-15T03:53:06.459258+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 58,
+      "data": {
+        "incident_id": 58,
+        "source_name": "Google News - Cyber Crime",
+        "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWUwyMXVLVDQ5MURXWTNpSzhvd3BEbUhPWlRXaW9OQkpWbXFMc05iT3hma19yZld1YXRhaG1wd1VwSjJybE5raF9LN1QwNnF4MnV2Zk85LTI4M2pNVEtrQlZ3QTJCekZvZUNMZUtTdmkxdS1XZ2JHNGtIMW80X2lTcXVrdnNKUjdNUXpNUDdhY2oySTFwTUl0azA5YjQ4NDBzb3p4d2gtZXFLUEsyVHF3LUtneWh0TENYQzlSS0tpY191WTBBWmVYWVgwbkhLbnVkNkNj0gHYAUFVX3lxTE9iZ2EzNWJNREhDeWoyR09SOUlsQnN5d3pjby1UeHdETjdxejRQLVdLMGNYVGxqNlhMVVRMWG1CSV9vb0hvVEgxanBUNjVUcHlxTFFlV1dIRHBkVnRadDFHcFhMVHRxUFlWTkFrb0ZfTlAwa0k2QzRGUm5WOVBQWDJDQXNhRi13WS1ZejVzUXJPcWFCbERlaWRuaC05R1FKU1NfVDdaXzV5RVdLd0dPTHhWUnpzeldyUDBhVHpncWhUVDluODl0QUhpeTYxaDRXNW1wNktiaGU1aQ?oc=5",
+        "published_at": "Wed, 14 Oct 2026 22:50:58 GMT"
+      },
+      "previous_hash": "4a8c2173535e5ef9f2638673047e741e93ade9f2cf487caf9b778409d648faad",
+      "hash": "9bba9227e01ad3b521b9bec62019eb90f38d0b427dc7819bf6b59543699032b5"
+    },
+    {
+      "index": 70,
+      "timestamp": "2026-10-15T03:53:06.531587+00:00",
+      "event_type": "EVIDENCE_RECORDED",
+      "entity_type": "EVIDENCE",
+      "entity_id": 58,
+      "data": {
+        "incident_id": 58,
+        "source_id": 58,
+        "evidence_type": "impact_indicator",
+        "evidence_text": "Emergency response",
+        "confidence": 95
+      },
+      "previous_hash": "9bba9227e01ad3b521b9bec62019eb90f38d0b427dc7819bf6b59543699032b5",
+      "hash": "41f24f9cbd6004dfc316a2ac09a36c0acc616003176d7e77ee95eb53e049f893"
+    },
+    {
+      "index": 71,
+      "timestamp": "2026-10-15T03:53:06.602780+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 59,
+      "data": {
+        "incident_type": "General",
+        "title": "Cyber Rakshika Mission: Ahmedabad Police Arrest Eight For Online Harassment - Rediff",
+        "location": "Ahmedabad",
+        "severity": "LOW",
+        "confidence": 65,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "41f24f9cbd6004dfc316a2ac09a36c0acc616003176d7e77ee95eb53e049f893",
+      "hash": "1d634810b8375294fca4df49a9733fbc19f860e87e9f740acab905e09f3eaa22"
+    },
+    {
+      "index": 72,
+      "timestamp": "2026-10-15T03:53:06.636834+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 59,
+      "data": {
+        "incident_id": 59,
+        "source_name": "Google News - Cyber Crime",
+        "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZEt3QXpDaVRJUFBPVzM1SFFlZG41bmR6cHd0U2RSNWdpSDBIbktEWmJrXy1KUnNWUGFvdC1ibTBSeGJFNFE5d3RVU3praFZNRWExSl9XaWoxckpyN1BqcWVJU2ozZjlkQUdSeEF2bElRSHM4eExpVlp2NlNQZUFmc0hPb3hWaFFGaVdNTlgzOGdZNm95NjJYZnR4VEh1WE5yV1FB0gGjAUFVX3lxTFBkS3dBekNpVElQUE9XMzVIUWVkbjVuZHpwd3RTZFI1Z2lIMEhuS0RaYmtfLUpSc1ZQYW90LWJtMFJ4YkU0UTl3dFVTemtoVk1FYTFKX1dpajFySnI3UGpxZUlTajNmOWRBR1J4QXZsSVFIczh4TGlWWnY2U1BlQWZzSE9veFZoUUZpV01OWDM4Z1k2b3k2MlhmdHhUSHVYTnJXUUE?oc=5",
+        "published_at": "Mon, 12 Oct 2026 12:51:37 GMT"
+      },
+      "previous_hash": "1d634810b8375294fca4df49a9733fbc19f860e87e9f740acab905e09f3eaa22",
+      "hash": "82c986c89268cd35f6539de45d2136253a3d406829de376603d15be8872f622a"
+    },
+    {
+      "index": 73,
+      "timestamp": "2026-10-15T03:53:06.730049+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 60,
+      "data": {
+        "incident_type": "Cyber Crime",
+        "title": "The great Indian scam trap: More aware, yet still vulnerable - The Times of India",
+        "location": "India",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "82c986c89268cd35f6539de45d2136253a3d406829de376603d15be8872f622a",
+      "hash": "3ed7eb8db2ce9dfde7f7de5dff43c8aef66d635b05a0b0c82df3a7d62d49cdb6"
+    },
+    {
+      "index": 74,
+      "timestamp": "2026-10-15T03:53:06.767486+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 60,
+      "data": {
+        "incident_id": 60,
+        "source_name": "Google News - Cyber Crime",
+        "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1ZFWUNtRVRKVHNhLWZqMWRQeHNHMTJHTmdCSVM4VnNUNVRsSkNSM09MdUdkNkJkYzQzRllRMlJ4NjU5bnVlMHk0VG1zN0xoZ0IyNW9fbWxQaVNiTjA2WGNsQWdDeDN4cENXNlpodE9ORTUxdnhkTS1BejlmMTRxWThad3U2N0JCcGRZZHRxUUNCSVJSQVRCb3p2cUlnTzdvYmhKUVNpaDZnVjRtbXlSckFqOTVHLTIwZ1ZDeUF2ZmJQRGk5?oc=5",
+        "published_at": "Tue, 13 Oct 2026 12:45:00 GMT"
+      },
+      "previous_hash": "3ed7eb8db2ce9dfde7f7de5dff43c8aef66d635b05a0b0c82df3a7d62d49cdb6",
+      "hash": "eb66a888dbaddeefe861817f65d6d6e8248dbb7dee70206deba3430f287ac746"
+    },
+    {
+      "index": 75,
+      "timestamp": "2026-10-15T03:53:06.858571+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 61,
+      "data": {
+        "incident_type": "Cyber Crime",
+        "title": "Retired Scientist Loses Rs 1.25 Crore To Digital Arrest Scam, 11 Arrested - NDTV",
+        "location": "Unknown",
+        "severity": "LOW",
+        "confidence": 65,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "eb66a888dbaddeefe861817f65d6d6e8248dbb7dee70206deba3430f287ac746",
+      "hash": "5c6beb342d80c062f99173abf0515bfb2efc5cad9cc0c752554931e8628741a3"
+    },
+    {
+      "index": 76,
+      "timestamp": "2026-10-15T03:53:06.907654+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 61,
+      "data": {
+        "incident_id": 61,
+        "source_name": "Google News - Cyber Crime",
+        "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRC13UFItaHFNVjNGME96UlNrWkhFeWVvZWNCbUl3Qld3eDFFVkd1aXQwQkMyQUdnUUF6NVFKUUE4aXVBR1lmeno4emFjU05zaGRKeWpJejdubDc2VmNuV242Sl80bU5tV2lzeEE5NDh1ZXpybUR3WkRCVzE4aTFMMC1FcFV5YnExdDNldTZwS2VXTkdKeXNMWktuMWVRNVpaR1p5RU9TMnREM3ZLdVhxS1F3c9IBuwFBVV95cUxQYUx1ZEY1YlRON2RxRUdYV3hpS0U4SWJtQjFCTU1Na0hFUFJJc0ozS1RGdVdlZWNWSnBSbDdkSU5ZUzFicGNUUEJPR1ZIb2kwV1kwV3h0dWp0WTg3UGwyNU9zdVRvalNPWnFrM3l6QmVRVkVYaDl4TlhhQWdSQTN6WERVbzRuTzdGamQtRkFBM1ZUdXhSRW9nS215SFQxQ2dObTdTUzYzMTUwZHZkTDBDTjFYRjRUQWI4Qnk0?oc=5",
+        "published_at": "Wed, 14 Oct 2026 00:51:38 GMT"
+      },
+      "previous_hash": "5c6beb342d80c062f99173abf0515bfb2efc5cad9cc0c752554931e8628741a3",
+      "hash": "18485ef6370cf58702baff90f4f73fb93de37f1d26d0ba95d85609cc5c635940"
+    },
+    {
+      "index": 77,
+      "timestamp": "2026-10-15T03:53:06.974228+00:00",
+      "event_type": "INCIDENT_DETECTED",
+      "entity_type": "INCIDENT",
+      "entity_id": 62,
+      "data": {
+        "incident_type": "Cyber Crime",
+        "title": "Cyber Scam Fears Cause Indians to Alter Online Habits, Threatening Digital Push - Pragativadi",
+        "location": "India",
+        "severity": "LOW",
+        "confidence": 85,
+        "source_type": "OSINT"
+      },
+      "previous_hash": "18485ef6370cf58702baff90f4f73fb93de37f1d26d0ba95d85609cc5c635940",
+      "hash": "23e6f8875c6a27b2d92d108d4d1917480700cd95d6c0f1714ac6b731bed130c8"
+    },
+    {
+      "index": 78,
+      "timestamp": "2026-10-15T03:53:07.009832+00:00",
+      "event_type": "SOURCE_RECORDED",
+      "entity_type": "SOURCE",
+      "entity_id": 62,
+      "data": {
+        "incident_id": 62,
+        "source_name": "Google News - Cyber Crime",
+        "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQlRZTWxXMkhEb0trOGJaRmstRElUWlhISFFEcTRSYnVsWndvcGJrNGd2dUxlRnIzb3Vxa2p6ZFhNbkV5Wi1KaHllNXYtMWJVMWRreV9peENOenRiRXdWTWRYVUF6ekFhTGQtZ0IyM29WM29CRFRSTzFmdVVVMkpaZ2NR?oc=5",
+        "published_at": "Mon, 12 Oct 2026 08:17:41 GMT"
+      },
+      "previous_hash": "23e6f8875c6a27b2d92d108d4d1917480700cd95d6c0f1714ac6b731bed130c8",
+      "hash": "4dab18a56a5e0ec94689b641bc5d2d4daee6f1f43012f79f3747b699d42a903b"
+    },
+    {
+      "index": 79,
+      "timestamp": "2026-10-15T03:56:25.253993+00:00",
+      "event_type": "CORROBORATION_RUN",
+      "entity_type": "CITIZEN_REPORT",
+      "entity_id": 1,
+      "data": {
+        "matches_found": 16,
+        "best_match_score": 60,
+        "best_incident_id": 45,
+        "resulting_status": "UNVERIFIED"
+      },
+      "previous_hash": "4dab18a56a5e0ec94689b641bc5d2d4daee6f1f43012f79f3747b699d42a903b",
+      "hash": "1f98b7144ba19ec2881ef3e401e2218a028268dfd4b9d9648d552676cf0ef594"
+    },
+    {
+      "index": 80,
+      "timestamp": "2026-10-15T04:14:24.343939+00:00",
+      "event_type": "CTI_ANALYSIS",
+      "entity_type": "CTI_REPORT",
+      "entity_id": 5,
+      "data": {
+        "domain": "amazan.com",
+        "risk_score": 20,
+        "risk_level": "LOW",
+        "confidence": 70,
+        "indicator_count": 1
+      },
+      "previous_hash": "1f98b7144ba19ec2881ef3e401e2218a028268dfd4b9d9648d552676cf0ef594",
+      "hash": "c0ee2004c8e1209f242880c8434bac128c3afa254eeec8bd0eb5723366445c46"
+    },
+    {
+      "index": 81,
+      "timestamp": "2026-10-15T04:16:44.773184+00:00",
+      "event_type": "CTI_ANALYSIS",
+      "entity_type": "CTI_REPORT",
+      "entity_id": 6,
+      "data": {
+        "domain": "github.com",
+        "risk_score": 0,
+        "risk_level": "LOW",
+        "confidence": 60,
+        "indicator_count": 0
+      },
+      "previous_hash": "c0ee2004c8e1209f242880c8434bac128c3afa254eeec8bd0eb5723366445c46",
+      "hash": "a70fa2ca79911c16beee78ec67604caacf52f0135b5aded209a8c190f51acdc2"
+    },
+    {
+      "index": 82,
+      "timestamp": "2026-10-15T04:17:01.236927+00:00",
+      "event_type": "CTI_ANALYSIS",
+      "entity_type": "CTI_REPORT",
+      "entity_id": 7,
+      "data": {
+        "domain": "htps",
+        "risk_score": 0,
+        "risk_level": "LOW",
+        "confidence": 60,
+        "indicator_count": 0
+      },
+      "previous_hash": "a70fa2ca79911c16beee78ec67604caacf52f0135b5aded209a8c190f51acdc2",
+      "hash": "ec2f5a8219c5a31b923044d41f971924f3bef8b81402f7b7344d641fd859f252"
+    },
+    {
+      "index": 83,
+      "timestamp": "2026-10-15T04:17:09.432166+00:00",
+      "event_type": "CTI_ANALYSIS",
+      "entity_type": "CTI_REPORT",
+      "entity_id": 8,
+      "data": {
+        "domain": "github.com",
+        "risk_score": 0,
+        "risk_level": "LOW",
+        "confidence": 60,
+        "indicator_count": 0
+      },
+      "previous_hash": "ec2f5a8219c5a31b923044d41f971924f3bef8b81402f7b7344d641fd859f252",
+      "hash": "f8595770ea66d67ba7d3528244625a885bf41f207a8582020fd4007a78f7e3bf"
+    },
+    {
+      "index": 84,
+      "timestamp": "2026-10-15T04:17:49.137245+00:00",
+      "event_type": "CTI_ANALYSIS",
+      "entity_type": "CTI_REPORT",
+      "entity_id": 9,
+      "data": {
+        "domain": "zero.webappsecurity.com",
+        "risk_score": 20,
+        "risk_level": "LOW",
+        "confidence": 70,
+        "indicator_count": 1
+      },
+      "previous_hash": "f8595770ea66d67ba7d3528244625a885bf41f207a8582020fd4007a78f7e3bf",
+      "hash": "0e413041cf7832a7d1d57b6b3334c6da2cd8feaa55b4b12a144771d11d98210c"
+    }
+  ],
+  "last_hash": "0e413041cf7832a7d1d57b6b3334c6da2cd8feaa55b4b12a144771d11d98210c",
+  "updated_at": "2026-10-15T04:17:49.137245+00:00"
+}
